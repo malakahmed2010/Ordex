@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>   — اختيار الدورOrdex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="STYLE.CSS" />
+</head>
+<body dir="rtl">
+  <main class="container">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" type="button">
+      <span class="theme-icon">🌙</span>
+    </button>
+
+    <header class="header">
+      <div class="logo-wrap">
+        <img src="WhatsApp Image 2025-11-10 at 20.51.35_3a16b943.jpg" alt="Ordex"  class="logo" />
+      </div>
+      <div class="brand">
+        <h1>Ordex</h1>
+        <p class="tag">اختار دورك — مطعم أو مستخدم</p>
+      </div>
+    </header>
+
+    <section id="choice" class="card">
+      <div class="welcome-text">
+        <h2>مرحباً بك في   Ordex 👋</h2>
+        <p>اختر نوع حسابك لتبدأ رحلتك معنا</p>
+      </div>
+      <div class="cols">
+        <div class="choice-card restaurant-choice">
+          <div class="choice-icon">🍽</div>
+          <h3>أنا مطعم</h3>
+          <p>سجل مطعمك لرفع المنيو واستقبال طلبات العملاء</p>
+          <button id="restaurantLoginBtn" class="btn primary" type="button">تسجيل دخول</button>
+          <button id="restaurantRegisterBtn" class="btn ghost" type="button">تسجيل جديد</button>
+        </div>
+        <div class="choice-card user-choice">
+          <div class="choice-icon">👤</div>
+          <h3>أنا مستخدم</h3>
+          <p>إنشئ حساب وابدأ تصفح المطاعم المناسبة لحالتك</p>
+          <button id="userLoginBtn" class="btn primary" type="button">تسجيل دخول</button>
+          <button id="userRegisterBtn" class="btn ghost" type="button">تسجيل جديد</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="restaurant-login" class="card hidden">
+      <button class="link-back" type="button" aria-label="العودة للصفحة السابقة">◀ العودة</button>
+      <div class="form-header">
+        <h2>تسجيل دخول مطعم 🏪</h2>
+        <p class="form-subtitle">ادخل بياناتك للوصول لحسابك</p>
+      </div>
+
+      <form id="frmRestaurantLogin" class="form">
+        <div class="form-section">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📧 البريد الإلكتروني</span>
+                <input type="email" name="email" class="form-input" placeholder="restaurant@test.com" required />
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">🔒 كلمة المرور</span>
+                <input type="password" name="password" class="form-input" placeholder="••••••" required />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary btn-large" type="submit">✨ دخول</button>
+          <button class="btn ghost" type="button" id="cancelRestaurantLogin">إلغاء</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="restaurant-form" class="card hidden">
+      <button class="link-back" type="button" aria-label="العودة للصفحة السابقة">◀ العودة</button>
+      <div class="form-header">
+        <h2>تسجيل مطعم جديد</h2>
+        <p class="form-subtitle">املأ البيانات التالية لبدء رحلتك معنا</p>
+      </div>
+
+      <form id="frmRestaurant" class="form restaurant-form">
+        <div class="form-section">
+          <h3 class="section-title">📋 المعلومات الأساسية</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">🏪 اسم المطعم</span>
+                <input name="name" class="form-input" placeholder="أدخل اسم المطعم" required />
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📧 البريد الإلكتروني</span>
+                <input type="email" name="email" class="form-input" placeholder="example@restaurant.com" required />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3 class="section-title">📞 معلومات التواصل</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📱 رقم تواصل رئيسي</span>
+                <input name="phone" class="form-input" placeholder="05xxxxxxxx" required />
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📲 رقم تواصل إضافي</span>
+                <input name="phone2" class="form-input" placeholder="05xxxxxxxx (اختياري)" />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3 class="section-title">📄 المستندات المطلوبة</h3>
+          <div class="form-grid">
+            <div class="form-group file-upload">
+              <label class="form-label">
+                <span class="label-text">🏢 الشهادة التجارية</span>
+                <div class="file-input-wrapper">
+                  <input type="file" name="commercial" class="form-input file-input" accept=".pdf,.jpg,.png" />
+                  <span class="file-input-label">اختر ملف (PDF, JPG, PNG)</span>
+                </div>
+              </label>
+            </div>
+
+            <div class="form-group file-upload">
+              <label class="form-label">
+                <span class="label-text">🏥 الشهادة الصحية</span>
+                <div class="file-input-wrapper">
+                  <input type="file" name="health" class="form-input file-input" accept=".pdf,.jpg,.png" />
+                  <span class="file-input-label">اختر ملف (PDF, JPG, PNG)</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="submitRestaurant" class="btn primary btn-large" type="submit">
+            ✨ إرسال الطلب
+          </button>
+          <button class="btn ghost" type="button" id="cancelRestaurant">إلغاء</button>
+        </div>
+      </form>
+
+      <div class="info-box">
+        <p class="note">⏱ بعد الإرسال: سيتم مراجعة البيانات خلال 24 ساعة. (نموذج تجريبي)</p>
+      </div>
+    </section>
+
+    <section id="user-register" class="card hidden">
+      <button class="link-back" type="button" aria-label="العودة للصفحة السابقة">◀ العودة</button>
+      <div class="form-header">
+        <h2>إنشاء حساب مستخدم</h2>
+        <p class="form-subtitle">انضم إلينا واستكشف أفضل المطاعم المناسبة لك</p>
+      </div>
+
+      <form id="frmUser" class="form user-form">
+        <div class="form-section">
+          <h3 class="section-title">👤 المعلومات الشخصية</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">✏ الاسم الكامل</span>
+                <input name="name" class="form-input" placeholder="أدخل اسمك الكامل" required />
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📧 البريد الإلكتروني</span>
+                <input type="email" name="email" class="form-input" placeholder="example@email.com" required />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3 class="section-title">🔐 معلومات الحساب</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📱 رقم الهاتف</span>
+                <input name="phone" class="form-input" placeholder="05xxxxxxxx" required />
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">🔒 كلمة المرور</span>
+                <input type="password" name="password" class="form-input" placeholder="اختر كلمة مرور قوية" required />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="submitUser" class="btn primary btn-large" type="submit">
+            ✨ إنشاء الحساب
+          </button>
+          <button class="btn ghost" type="button" id="cancelUser">إلغاء</button>
+        </div>
+      </form>
+
+      <div class="info-box">
+        <p class="note">🎉 بعد التسجيل ستتمكن من تصفح المطاعم المناسبة لحالتك الصحية</p>
+      </div>
+    </section>
+
+    <section id="user-login" class="card hidden">
+      <button class="link-back" type="button" aria-label="العودة للصفحة السابقة">◀ العودة</button>
+      <div class="form-header">
+        <h2>تسجيل دخول مستخدم 👤</h2>
+        <p class="form-subtitle">ادخل بياناتك للوصول لحسابك</p>
+      </div>
+
+      <form id="frmLogin" class="form">
+        <div class="form-section">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📧 البريد الإلكتروني</span>
+                <input name="email" type="email" class="form-input" placeholder="user@test.com" required />
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">🔒 كلمة المرور</span>
+                <input name="password" type="password" class="form-input" placeholder="••••••" required />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary btn-large" type="submit">✨ دخول</button>
+          <button class="btn ghost" type="button" id="toRegister">إنشاء حساب</button>
+        </div>
+      </form>
+
+      <div class="info-box">
+        <p class="note">🔐 للتجربة استخدم: user@test.com / 123456</p>
+      </div>
+    </section>
+
+    <section id="dashboard" class="card hidden">
+      <div class="dash-head">
+        <div>
+          <strong id="dashUserName"></strong>
+          <div id="dashUserEmail" class="muted"></div>
+        </div>
+        <div class="dash-actions">
+          <button class="btn ghost" id="shareLocation" type="button">مشاركة الموقع</button>
+          <button class="btn danger" id="logout" type="button">خروج</button>
+        </div>
+      </div>
+
+      <div class="restaurants-list" id="restaurantsList"></div>
+    </section>
+
+    <section id="restaurant-dashboard" class="card hidden">
+      <div class="dash-head">
+        <div>
+          <strong id="restaurantName">🏪 مطعمي</strong>
+          <div id="restaurantEmail" class="muted"></div>
+        </div>
+        <div class="dash-actions">
+          <button class="btn danger" id="logoutRestaurant" type="button">خروج</button>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="menu" type="button">📋 المنيو</button>
+        <button class="tab-btn" data-tab="orders" type="button">🛒 الطلبات</button>
+      </div>
+
+      <div id="menu-tab" class="tab-content active">
+        <div class="add-item-section">
+          <h3>➕ إضافة عنصر جديد للمنيو</h3>
+          <form id="addMenuItemForm" class="form menu-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label">
+                  <span class="label-text">🍽 اسم الوجبة</span>
+                  <input name="itemName" class="form-input" placeholder="مثال: برجر" required />
+                </label>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">
+                  <span class="label-text">💰 السعر</span>
+                  <input type="number" name="price" class="form-input" placeholder="30" required />
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">📝 الوصف</span>
+                <textarea name="description" class="form-input" rows="2" placeholder="وصف مختصر للوجبة"></textarea>
+              </label>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <span class="label-text">🏥 مناسب لـ</span>
+                <div class="checkbox-group">
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="suitableFor" value="diabetes" />
+                    <span>مرضى السكر</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="suitableFor" value="cholesterol" />
+                    <span>الكوليسترول</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="suitableFor" value="hypertension" />
+                    <span>ضغط الدم</span>
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="suitableFor" value="all" checked />
+                    <span>الكل</span>
+                  </label>
+                </div>
+              </label>
+            </div>
+
+            <button type="submit" class="btn primary">✨ إضافة للمنيو</button>
+          </form>
+        </div>
+
+        <div class="menu-items-section">
+          <h3>📋 قائمة المنيو</h3>
+          <div id="menuItemsList" class="menu-items-list"></div>
+        </div>
+      </div>
+
+      <div id="orders-tab" class="tab-content">
+        <h3>🛒 الطلبات</h3>
+        <div id="ordersList" class="orders-list"></div>
+      </div>
+    </section>
+
+    <section id="admin" class="card hidden">
+      <button class="link-back" type="button" aria-label="العودة للصفحة السابقة">◀ العودة</button>
+      <h2>لوحة إدارة (Mock)</h2>
+      <div id="pendingList"></div>
+    </section>
+
+    <div id="toast" class="toast hidden"></div>
+  </main>
+
+  <script src="MAIN.JS"></script>
+</body>
+</html>
